@@ -151,7 +151,7 @@
       "icon": "assets/logo.svg",
       "cover": "assets/tablet_wave_mode.png",
       "tagline": "Tu cabina DJ en tu pantalla táctil",
-      "summary": "La cabina DJ open source más potente, portada a Android. Ahora con separación de STEMS por IA en el dispositivo (Voz, Batería, Bajo, Melodía), formas de onda fluidas por GPU a 90/120 Hz, nueva skin Lite de ultra-bajo consumo y compatibilidad desde Android 10.",
+      "summary": "La cabina DJ open source más potente, portada a Android. Con Automix inteligente y Auto Sync progresivo, Groove Station 6+2 (hasta 32 steps) con GrooveSynth integrado, separación de STEMS por IA en el dispositivo, formas de onda fluidas por GPU, soporte Launchpad X y Mini (MK1/MK2/MK3), audio USB ADPF y compatibilidad desde Android 10.",
       "description": "El legendario software open source **Mixxx** adaptado a pantallas táctiles y controladoras USB. Con el modo de ondas **WAVE de cabina**, **Split Cue** y motor de audio de 32 bits y baja latencia.",
       "tags": [
         "Android 10 – 16",
@@ -170,13 +170,15 @@
         "type": "release"
       },
       "fallback": {
-        "version": "v1.8.0",
-        "url": "https://github.com/JaviLabarumDJ/mixxx-android/releases/download/v1.8.0-android/mixxx-android-v1.8.0.apk",
-        "size": "272 MB"
+        "version": "v1.9.0",
+        "url": "https://github.com/JaviLabarumDJ/mixxx-android/releases/download/v1.9.0-android/mixxx-android-v1.9.0.apk",
+        "size": "266 MB"
       },
       "badges": [
-        "Groove Station (Secuenciador 16 steps y drum pads)",
-        "Soporte Novation Launchpad X por USB",
+        "Automix inteligente con Auto Sync y retorno suave de tempo",
+        "Groove Station 6+2 (32 steps) con GrooveSynth",
+        "Soporte Novation Launchpad X y Mini (MK1/MK2/MK3)",
+        "Botón Q (Quantize) y Crossfader OFF (XF) simétrico",
         "Mapeo Gemini GMX oficial (@luchomateo)",
         "Estación de 16 Samplers con audio propio",
         "Lectura directa de pendrives Rekordbox y Engine DJ",
@@ -228,6 +230,24 @@
       "featuresTitle": "Diseñado por y para DJs",
       "featuresIntro": "No es un reproductor simplificado: es el motor nativo completo de Mixxx corriendo en Android con punto flotante de 32 bits y aceleración gráfica QML.",
       "features": [
+        {
+          "icon": "🤖",
+          "title": "Automix inteligente con Auto Sync progresivo",
+          "text": "Nuevo botón AUTO SYNC en Automix: cuadra el BPM dentro de un ±12% y la fase al vuelo (esperando al análisis de beat si la pista es nueva) y, tras completar la transición, devuelve suavemente el pitch al 0.0% durante 12 segundos sin saltos audibles ni bloqueos de pantalla.",
+          "pill": "Novedad v1.9.0"
+        },
+        {
+          "icon": "🎛️",
+          "title": "Quantize rápido (Q), Crossfader OFF y barra adaptable",
+          "text": "Botón dedicado Q en Classic, Booth y Lite, opción XF OFF en barras superiores simétricas con desplazamiento horizontal adaptable en móviles y tablets, además de Snare RMX corregido con ataque completo en FX Station.",
+          "pill": "Novedad v1.9.0"
+        },
+        {
+          "icon": "🥁",
+          "title": "Groove Station 6+2 (32 steps) y GrooveSynth",
+          "text": "Evolución del secuenciador en vivo con arquitectura de 6 pistas rítmicas + 2 canales de sintetizador GrooveSynth integrado, patrones de hasta 32 pasos y soporte plug & play ampliado para Launchpad Mini (MK1/MK2/MK3), además de optimización USB ADPF.",
+          "pill": "Novedad v1.9.0"
+        },
         {
           "icon": "🥁",
           "title": "Groove Station: Secuenciador y caja de ritmos en vivo",
